@@ -1,0 +1,28 @@
+baseURL = 'https://chess.mollysec.com/'
+languageCode = 'en-gb'
+title = 'mollysec | Chess'
+theme = 'PaperMod'
+
+[params]
+  description = 'A chess improvement journal, including training and reflections.'
+  author = 'mollysec'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+
+[params.homeInfoParams]
+  Title = 'Chess improvement'
+  Content = 'A journal of chess training, progress and reflections.'
+
+[menu]
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 1
+  [[menu.main]]
+    name = 'Posts'
+    url = '/posts/'
+    weight = 2
+  [[menu.main]]
+    name = 'About'
+    url = '/about/'
+    weight = 3
