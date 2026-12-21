@@ -4,14 +4,14 @@ title = 'mollysec | Chess'
 theme = 'PaperMod'
 
 [params]
-  description = 'A chess improvement journal, including training and reflections.'
+  description = 'A personal journal of my attempts to improve at chess through studying, puzzle solving, and rapid (10) and daily games.'
   author = 'mollysec'
   defaultTheme = 'auto'
   ShowReadingTime = true
 
 [params.homeInfoParams]
-  Title = 'Chess improvement'
-  Content = 'A journal of chess training, progress and reflections.'
+  Title = 'Getting Better at Chess'
+  Content = 'A personal journal of my attempts to improve at chess through studying, puzzle solving, and rapid (10) and daily games.'
 
 [menu]
   [[menu.main]]
