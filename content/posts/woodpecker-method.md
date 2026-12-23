@@ -10,52 +10,52 @@ draft: true
 **Last data update:** 22 December 2026
 **Status:** Cycle 1 in progress
 
-## Why I Started This Experiment
 
-I've recently started playing chess again, and this time I want to approach improvement a little differently.
+# Who Am I?
 
-Like many amateur players, I've spent time solving tactical puzzles, playing games, and occasionally reviewing my mistakes. But I've often wondered how much of that practice translates into actual improvement.
+TL;DR: An average Joe.
 
-Solving a puzzle is one thing. Recognising the same tactical idea during a game, with the clock ticking and no indication that a tactic exists, is something else entirely.
+Like many people out there, I've been playing chess on and off for years. I started playing over the board (OTB) with friends as a kid, then got drawn into competitive esports ([Dota](https://liquipedia.net/dota2/Version_5.84c) and then [Dota 2](https://www.dota2.com/home)). I've been a [Chess.com](https://www.chess.com/) member since 2018, mostly playing daily and rapid games.
 
-That's what interested me about the Woodpecker Method.
+There have been periods when I actively tried to improve, mainly by reading books, but my rating has always fluctuated somewhere between 1100 and 1200. Eight years of playing (mostly) the London System on repeat yielded little progress; who would have guessed!
 
-Rather than continuously solving new puzzles, the method focuses on repeatedly solving the same collection, ideally becoming faster and more accurate with each cycle. The idea is that repeated exposure might help tactical patterns become easier to recognise, leaving more time and attention for calculating variations and making decisions.
+# Why I Started This Experiment
 
-I decided to track the process rather than rely on a vague feeling that I'm improving. This article is the beginning of that experiment, not a success story written after the fact.
+I've recently started playing chess more actively again, and this time I wanted to approach the game a little differently and see if I could actually get better at it. While I was researching different training methods, I came across [The Woodpecker Method](https://www.amazon.co.uk/dp/1784832774).
 
-## My Training Plan
+In brief, the method involves repeatedly solving the same set of tactical puzzles rather than continuously tackling new ones (as I did in the past). The idea is that repeated exposure reinforces pattern recognition and improves calculation speed, ideally making you faster and more accurate with each cycle.
 
-I'm working through an **Easy set of 222 puzzles**. The first cycle is deliberately manageable:
+I'm 37, work full-time (which also involves a fair amount of studying), and have limited time for chess. With that in mind, I came up with a manageable plan which brings us to the next section.
+
+# My Training Plan
+
+I'm working through the "easy" set of 222 puzzles. The plan is as follows:
 
 1. Solve **eight puzzles per day** until I finish the set.
 2. Record the time taken, score, and any useful notes for each puzzle.
-3. Take a **one- or two-day break** after completing the cycle.
-4. Restart the same 222 puzzles, rather than moving on to a new set.
-5. In later cycles, aim to increase the daily workload to **16 puzzles**, while watching for changes in accuracy and fatigue.
+3. Take a short break after completing the cycle.
+4. Start the next cycle using the same set, aiming to double the number of puzzles solved per day (e.g., from eight to sixteen in the second cycle).
+5. Repeat this process for each subsequent cycle until all puzzles can be solved in a single day or until I reach the planned seven cycles.
 
-The tracker currently provides for seven cycles, although how far I get, and how the pace develops, will be part of the story.
+Some additional notes that might be worth noting as potential confounding variables:
 
-I'm not treating speed as the only objective. A faster incorrect answer is not an improvement. Ideally, I want to see both more accurate solutions and less time spent identifying familiar patterns.
+- My main goal was to improve accuracy first, then speed. After all, a faster incorrect answer isn't really an improvement, is it? For this reason, I had imposed a time-limit of two minutes per puzzle.
+- I also planned to supplement my training by reading [The Amateur's Mind](https://www.amazon.co.uk/Amateurs-Mind-Turning-Misconceptions-Mastery/dp/1890085022) by Jeremy Silman whenever I had some extra time or energy, particularly over the weekends.
+- Over that time, I continued to play daily and rapid games online as normal.
 
-## What I'm Tracking
+# What I'm Tracking and How
 
-I built a small local tracking application that records each puzzle's position in the set, cycle, date, solve time, score, maximum possible points, and notes. It also stores Chess.com rating refreshes and game records.
+Since I exclusively play online (unfortunately, there aren't many chess clubs near me), I decided against setting up the positions on a physical board. Instead, I used [Chessvision.ai](https://chessvision.ai/) to create a private collection of all 222 puzzles on Chess.com. To simplify my tracking, I built a small local application, [Woodpecker Tracker](https://github.com/CSpanias/woodpecker-tracker), to record my training sessions and track my progress over time.
 
-The application exports a detailed JSON backup and an Excel spreadsheet for analysis. That gives me a way to compare cycles using the same measures, rather than changing the definition of progress halfway through.
+Each day, typically during my lunch break at work, I'd open my laptop, grab the book to check the solutions, log in to Chess.com, launch Woodpecker Tracker, and start solving puzzles.
 
-For each completed cycle, I plan to review:
+The application records each attempt, including how long it took, whether I solved it correctly, and any mistakes worth revisiting. In addition, it tracks my Chess.com rating and game history, allowing me to compare puzzle performance with my results in actual games. All this information was exported for analysis and formed the basis of this article.
 
-- **Completion:** start and finish dates, and number of puzzles solved.
-- **Accuracy:** points earned as a proportion of available points.
-- **Speed:** average, median, fastest, and slowest solve times.
-- **Mistakes:** recurring errors, difficult themes, and patterns I failed to recognise.
-- **Practical play:** Chess.com Rapid rating and performance in ten-minute and daily games.
-- **Subjective observations:** whether positions feel more familiar, whether decisions become easier, and whether the increased workload causes fatigue.
+This allowed me to evaluate my progress using actual data rather than relying solely on how much I felt I'd improved.
 
-The subjective notes matter, but I'll keep them separate from the measurable results.
+# Baseline: My First Cycle
 
-## Baseline: The First 136 Puzzles
+## WoodPecker Puzzles
 
 As of 22 December 2026, I'm still in my first cycle. Of the 222 planned puzzles, **136 have recorded completion data**, leaving 86 to go.
 
@@ -78,7 +78,7 @@ An accuracy of 69.26% also leaves plenty of room for improvement. More important
 
 At this stage, I cannot say whether the training is working. I haven't even completed the first pass, and there is no repeated-cycle data to compare yet.
 
-## What About My Chess Rating?
+## Chess Rating
 
 My Chess.com Rapid rating was **1,116 on 6 December** and **1,154 on 22 December**, a net increase of **38 points** between those recorded refreshes.
 
@@ -99,7 +99,7 @@ These games provide useful context, but the full-year totals should not be confu
 
 I also want to look beyond results. Am I overlooking fewer simple tactics? Am I recognising threats sooner? Am I making better decisions in positions that don't announce themselves as puzzles? Those questions are harder to quantify, but they are ultimately why I'm doing this.
 
-## What I'm Noticing So Far
+## Observations So Far
 
 One useful part of recording individual attempts is that a wrong answer doesn't have to disappear into a percentage. I can return to the note and ask what actually went wrong.
 
